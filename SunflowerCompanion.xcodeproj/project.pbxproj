@@ -1,0 +1,503 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		12EF57D3C13EF43FC0A01C9C /* SobrietyState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 219C2387E8AB13FCE802DA7C /* SobrietyState.swift */; };
+		35E58BF18936B69F03430A28 /* GroundingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EA24F7194A51937AA4241FF /* GroundingView.swift */; };
+		42EAAD7A266771EE780CE4C0 /* SamResponder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C21933C244A1877044EBA3D /* SamResponder.swift */; };
+		467F15409369BFCED95B42D2 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4023426AC78EEA047FEF190 /* ContentView.swift */; };
+		5469C14EBAB01DAE05D8CCB5 /* SobrietyStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AD552B4C378FC424B1CBA3E /* SobrietyStore.swift */; };
+		56AC9BF179055FA5480A4867 /* SunflowerCompanionApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7EEB2A1AEFD4CBCC8018E9B7 /* SunflowerCompanionApp.swift */; };
+		58087629AFF56BA9866EB075 /* SobrietyState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 219C2387E8AB13FCE802DA7C /* SobrietyState.swift */; };
+		637665866057B49972EE2AB1 /* SobrietyStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AD552B4C378FC424B1CBA3E /* SobrietyStore.swift */; };
+		655E0452F6105898A62F13F6 /* SobrietyAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = E90F4D8C9E339F5A705F899B /* SobrietyAttributes.swift */; };
+		8B8C5D64CBE1383CE51B15AC /* SunflowerWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E31B73BE184F88575A00F7E /* SunflowerWidget.swift */; };
+		CF8C59C8B713F4C709A86099 /* SobrietyAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = E90F4D8C9E339F5A705F899B /* SobrietyAttributes.swift */; };
+		E8F068A9B83515D2C2B77C01 /* WhisperToSamEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0EF2FE2BE2AF3516DAAC930E /* WhisperToSamEngine.swift */; };
+		EDE7E28F24DA5A69AAE37C4A /* WhisperToSamView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4727B8E87240B8B586B5D37B /* WhisperToSamView.swift */; };
+		F5AEEA8E4CFE1952039C5524 /* SunflowerWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = D177893A77EDE53AEFCB7337 /* SunflowerWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		AF371E8276F60EBD5276240E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9F629BF2BB4411C17422ACA6 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8D81263B44D3F00CF9388F48;
+			remoteInfo = SunflowerWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		9AC24D6EAEA4362BC91BF370 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				F5AEEA8E4CFE1952039C5524 /* SunflowerWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0AD552B4C378FC424B1CBA3E /* SobrietyStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SobrietyStore.swift; sourceTree = "<group>"; };
+		0EF2FE2BE2AF3516DAAC930E /* WhisperToSamEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WhisperToSamEngine.swift; sourceTree = "<group>"; };
+		219C2387E8AB13FCE802DA7C /* SobrietyState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SobrietyState.swift; sourceTree = "<group>"; };
+		2E31B73BE184F88575A00F7E /* SunflowerWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SunflowerWidget.swift; sourceTree = "<group>"; };
+		3EA24F7194A51937AA4241FF /* GroundingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GroundingView.swift; sourceTree = "<group>"; };
+		4727B8E87240B8B586B5D37B /* WhisperToSamView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WhisperToSamView.swift; sourceTree = "<group>"; };
+		7EEB2A1AEFD4CBCC8018E9B7 /* SunflowerCompanionApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SunflowerCompanionApp.swift; sourceTree = "<group>"; };
+		8C21933C244A1877044EBA3D /* SamResponder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SamResponder.swift; sourceTree = "<group>"; };
+		BF10634F25F1586FC312B36D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		CD8634A287AB29F1704658C0 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		D177893A77EDE53AEFCB7337 /* SunflowerWidget.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = SunflowerWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		D4023426AC78EEA047FEF190 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		D4D0BA8C4F98D7BBCE56D715 /* SunflowerCompanion.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = SunflowerCompanion.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E90F4D8C9E339F5A705F899B /* SobrietyAttributes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SobrietyAttributes.swift; sourceTree = "<group>"; };
+		EF451EDCCF1412EB87FCD001 /* SunflowerWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = SunflowerWidget.entitlements; sourceTree = "<group>"; };
+		F55E9562E22571E8F49E37B9 /* SunflowerCompanion.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = SunflowerCompanion.entitlements; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		17E877F1C80ABD35CF4EB819 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				D4023426AC78EEA047FEF190 /* ContentView.swift */,
+				3EA24F7194A51937AA4241FF /* GroundingView.swift */,
+				4727B8E87240B8B586B5D37B /* WhisperToSamView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		2AB02559036C78FE18B64A3E /* Intelligence */ = {
+			isa = PBXGroup;
+			children = (
+				8C21933C244A1877044EBA3D /* SamResponder.swift */,
+			);
+			path = Intelligence;
+			sourceTree = "<group>";
+		};
+		3699106DE04D10E93F9055BA /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D4D0BA8C4F98D7BBCE56D715 /* SunflowerCompanion.app */,
+				D177893A77EDE53AEFCB7337 /* SunflowerWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		3E2C7E4E6DF71A2770E591D4 = {
+			isa = PBXGroup;
+			children = (
+				D0B7F85D81A6BAEE57646264 /* SunflowerCompanion */,
+				F1F6F050E7EA4B0054F89B42 /* SunflowerLiveActivity */,
+				52B6D00A1668BD502E060611 /* SunflowerWidget */,
+				3699106DE04D10E93F9055BA /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		52B6D00A1668BD502E060611 /* SunflowerWidget */ = {
+			isa = PBXGroup;
+			children = (
+				CD8634A287AB29F1704658C0 /* Info.plist */,
+				EF451EDCCF1412EB87FCD001 /* SunflowerWidget.entitlements */,
+				2E31B73BE184F88575A00F7E /* SunflowerWidget.swift */,
+			);
+			path = SunflowerWidget;
+			sourceTree = "<group>";
+		};
+		C6ADDB99333473B33457F22B /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				219C2387E8AB13FCE802DA7C /* SobrietyState.swift */,
+				0AD552B4C378FC424B1CBA3E /* SobrietyStore.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		D0B7F85D81A6BAEE57646264 /* SunflowerCompanion */ = {
+			isa = PBXGroup;
+			children = (
+				BF10634F25F1586FC312B36D /* Info.plist */,
+				F55E9562E22571E8F49E37B9 /* SunflowerCompanion.entitlements */,
+				7EEB2A1AEFD4CBCC8018E9B7 /* SunflowerCompanionApp.swift */,
+				FD89E7B94DDEA2EB6032EDFD /* Audio */,
+				2AB02559036C78FE18B64A3E /* Intelligence */,
+				C6ADDB99333473B33457F22B /* Models */,
+				17E877F1C80ABD35CF4EB819 /* Views */,
+			);
+			path = SunflowerCompanion;
+			sourceTree = "<group>";
+		};
+		F1F6F050E7EA4B0054F89B42 /* SunflowerLiveActivity */ = {
+			isa = PBXGroup;
+			children = (
+				E90F4D8C9E339F5A705F899B /* SobrietyAttributes.swift */,
+			);
+			path = SunflowerLiveActivity;
+			sourceTree = "<group>";
+		};
+		FD89E7B94DDEA2EB6032EDFD /* Audio */ = {
+			isa = PBXGroup;
+			children = (
+				0EF2FE2BE2AF3516DAAC930E /* WhisperToSamEngine.swift */,
+			);
+			path = Audio;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		252B5A46846D791B0F628FBB /* SunflowerCompanion */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F645543299A7698D6BE2EC01 /* Build configuration list for PBXNativeTarget "SunflowerCompanion" */;
+			buildPhases = (
+				FE373B9A9FC1AB828BBC9F9D /* Sources */,
+				9AC24D6EAEA4362BC91BF370 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4A5EA11CDD62C6FDC4DA3C13 /* PBXTargetDependency */,
+			);
+			name = SunflowerCompanion;
+			packageProductDependencies = (
+			);
+			productName = SunflowerCompanion;
+			productReference = D4D0BA8C4F98D7BBCE56D715 /* SunflowerCompanion.app */;
+			productType = "com.apple.product-type.application";
+		};
+		8D81263B44D3F00CF9388F48 /* SunflowerWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 184B5EFD047620CD8359A3D9 /* Build configuration list for PBXNativeTarget "SunflowerWidget" */;
+			buildPhases = (
+				19BD9E1FF149A23464F6B316 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SunflowerWidget;
+			packageProductDependencies = (
+			);
+			productName = SunflowerWidget;
+			productReference = D177893A77EDE53AEFCB7337 /* SunflowerWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		9F629BF2BB4411C17422ACA6 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					252B5A46846D791B0F628FBB = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					8D81263B44D3F00CF9388F48 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = A709E326D33BBF298D17D28B /* Build configuration list for PBXProject "SunflowerCompanion" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 3E2C7E4E6DF71A2770E591D4;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				252B5A46846D791B0F628FBB /* SunflowerCompanion */,
+				8D81263B44D3F00CF9388F48 /* SunflowerWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		19BD9E1FF149A23464F6B316 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				655E0452F6105898A62F13F6 /* SobrietyAttributes.swift in Sources */,
+				12EF57D3C13EF43FC0A01C9C /* SobrietyState.swift in Sources */,
+				637665866057B49972EE2AB1 /* SobrietyStore.swift in Sources */,
+				8B8C5D64CBE1383CE51B15AC /* SunflowerWidget.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FE373B9A9FC1AB828BBC9F9D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				467F15409369BFCED95B42D2 /* ContentView.swift in Sources */,
+				35E58BF18936B69F03430A28 /* GroundingView.swift in Sources */,
+				42EAAD7A266771EE780CE4C0 /* SamResponder.swift in Sources */,
+				CF8C59C8B713F4C709A86099 /* SobrietyAttributes.swift in Sources */,
+				58087629AFF56BA9866EB075 /* SobrietyState.swift in Sources */,
+				5469C14EBAB01DAE05D8CCB5 /* SobrietyStore.swift in Sources */,
+				56AC9BF179055FA5480A4867 /* SunflowerCompanionApp.swift in Sources */,
+				E8F068A9B83515D2C2B77C01 /* WhisperToSamEngine.swift in Sources */,
+				EDE7E28F24DA5A69AAE37C4A /* WhisperToSamView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		4A5EA11CDD62C6FDC4DA3C13 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8D81263B44D3F00CF9388F48 /* SunflowerWidget */;
+			targetProxy = AF371E8276F60EBD5276240E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0AE45AF541EDF0F86DDF73A5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		13A7ACA29DDDB8A9EF436D08 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = SunflowerCompanion/SunflowerCompanion.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = SunflowerCompanion/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sushanth.sunflowercompanion;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		4D59919641F516938D7D6EB6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = SunflowerWidget/SunflowerWidget.entitlements;
+				INFOPLIST_FILE = SunflowerWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sushanth.sunflowercompanion.widget;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		4E41E678BB4D124545DA49B8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		56B7EAF6473265375A1E9EE1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = SunflowerWidget/SunflowerWidget.entitlements;
+				INFOPLIST_FILE = SunflowerWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sushanth.sunflowercompanion.widget;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		5E466BA6038248385A636B99 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = SunflowerCompanion/SunflowerCompanion.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = SunflowerCompanion/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.sushanth.sunflowercompanion;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		184B5EFD047620CD8359A3D9 /* Build configuration list for PBXNativeTarget "SunflowerWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4D59919641F516938D7D6EB6 /* Debug */,
+				56B7EAF6473265375A1E9EE1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A709E326D33BBF298D17D28B /* Build configuration list for PBXProject "SunflowerCompanion" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0AE45AF541EDF0F86DDF73A5 /* Debug */,
+				4E41E678BB4D124545DA49B8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F645543299A7698D6BE2EC01 /* Build configuration list for PBXNativeTarget "SunflowerCompanion" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5E466BA6038248385A636B99 /* Debug */,
+				13A7ACA29DDDB8A9EF436D08 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 9F629BF2BB4411C17422ACA6 /* Project object */;
+}
